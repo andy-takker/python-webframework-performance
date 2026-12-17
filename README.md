@@ -25,6 +25,8 @@ Routes:
 - `POST /cache/set`
 - `GET /mix`
 
+This repository contains the workloads only: no benchmark results are published here.
+
 ## Run services
 
 ```bash
@@ -34,7 +36,7 @@ docker compose up --build -d
 ## Test Performance
 
 ```bash
-export $APP_HOST=127.0.0.1 # or your real IP
+export APP_HOST=127.0.0.1 # or your real IP
 ```
 
 ### Ping
@@ -72,3 +74,7 @@ granian performance.server_litestar:app --host 0.0.0.0 --port 8000 --workers 4 -
 ```bash
 granian performance.server_litestar:app --interface asginl --workers 4 --workers-lifetime 6h --workers-max-rss 1024 --loop uvloop --backlog 4096 --backpressure 1024 --no-access-log --log-level info
 ```
+
+## License
+
+[MIT](./LICENSE)
